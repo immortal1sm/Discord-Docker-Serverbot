@@ -82,7 +82,7 @@ docker run -d \
   -v /var/run/docker.sock:/var/run/docker.sock \
   -e DISCORD_TOKEN="your_bot_token" \
   -e CLIENT_ID="your_client_id" \
-  -e GUILD_ID="your_guild_id" \
+  -e _ID="your__id" \
   -e CONTROL_CHANNEL="server-control" \
   -e SERVERS_JSON='{"server":{"displayName":"My Server","container":"my-container","serverName":"World","password":"s3cr3t"}}' \
   immortalism/discord-serverbot:latest
@@ -111,7 +111,7 @@ All settings are managed through environment variables in your `.env` file or Do
 |---|---|---|
 | `DISCORD_TOKEN` | Bot token from the Discord Developer Portal | `MTQ2Nz...` |
 | `CLIENT_ID` | Application Client ID | `123456789012345678` |
-| `GUILD_ID` | Discord server (guild) ID | `866693298986156042` |
+| `GUILD_ID` | Discord server (guild) ID | `12312312312341234` |
 
 #### Optional
 
